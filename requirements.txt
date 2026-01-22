@@ -1,0 +1,12 @@
+click==8.1.8
+python-dotenv==1.0.1
+crewai==0.130.0
+crewai-tools==0.47.1
+fastapi==0.110.3
+uvicorn==0.23.2
+openai==1.68.2
+python-multipart==0.0.21
+google-auth==2.47.0
+google-cloud-aiplatform==1.71.1
+vertexai==1.71.1
+google-generativeai==0.8.6
